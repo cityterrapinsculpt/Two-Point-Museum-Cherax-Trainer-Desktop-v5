@@ -6,18 +6,17 @@ Two Point Museum Cherax — Windows setup and configuration · Premium workspace
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Two Point Museum Cherax Trainer Desktop v5** for Windows.
+> **This is the download page.** Use the link below to get **Two Point Museum Cherax Trainer Desktop v5** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[mcrejkqwuqt.moltora.com](https://mcrejkqwuqt.moltora.com/)** |
-| **Full URL** | `https://mcrejkqwuqt.moltora.com/` |
+| **Direct link** | **[Download](https://mmfvccklrpz.valmorin.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[mcrejkqwuqt.moltora.com](https://mcrejkqwuqt.moltora.com/)** in your browser
+1. Open **[Download](https://mmfvccklrpz.valmorin.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
@@ -41,7 +40,7 @@ Two Point Museum Cherax — Windows setup and configuration · Premium workspace
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **mcrejkqwuqt.**, extract, open the app, and work with the full toolkit immediately.
+Download using the link above, extract, open the app, and work with the full toolkit immediately.
 
 ## What you get
 
